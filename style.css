@@ -1,0 +1,22 @@
+*{
+
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+
+    border: 5px solid green;
+    height: 150px;
+}
+
+.row{
+
+    border: 3px solid red;
+}
+
+.container-flude{
+
+    height: 200px;
+}
